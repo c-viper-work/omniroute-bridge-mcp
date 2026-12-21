@@ -1,5 +1,7 @@
 # OmniRoute Bridge MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-c-viper-work-omniroute-bridge-mcp-62f7d17a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-c-viper-work-omniroute-bridge-mcp-62f7d17a)
+
 [![MIT](https://img.shields.io/badge/license-MIT-a3e635)](LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-339933)](https://nodejs.org/)
 [![Dependencies](https://img.shields.io/badge/npm_dependencies-0-22d3ee)](package.json)
